@@ -30,7 +30,7 @@ max_relative_target: 5
 leader_arms:
   left:
     _target_: lerobot.common.robot_devices.motors.dynamixel.DynamixelMotorsBus
-    port: /dev/ttyDXL_leader_left
+    port: /dev/ttyDXL_master_left
     motors:  # window_x
       # name: (index, model)
       waist: [1, xm430-w350]
@@ -44,7 +44,7 @@ leader_arms:
       gripper: [9, xc430-w150]
   right:
     _target_: lerobot.common.robot_devices.motors.dynamixel.DynamixelMotorsBus
-    port: /dev/ttyDXL_leader_right
+    port: /dev/ttyDXL_master_right
     motors:  # window_x
       # name: (index, model)
       waist: [1, xm430-w350]
@@ -60,7 +60,7 @@ leader_arms:
 follower_arms:
   left:
     _target_: lerobot.common.robot_devices.motors.dynamixel.DynamixelMotorsBus
-    port: /dev/ttyDXL_follower_left
+    port: /dev/ttyDXL_puppet_left
     motors:
       # name: [index, model]
       waist: [1, xm540-w270]
@@ -74,7 +74,7 @@ follower_arms:
       gripper: [9, xm430-w350]
   right:
     _target_: lerobot.common.robot_devices.motors.dynamixel.DynamixelMotorsBus
-    port: /dev/ttyDXL_follower_right
+    port: /dev/ttyDXL_puppet_right
     motors:
       # name: [index, model]
       waist: [1, xm540-w270]
@@ -93,25 +93,25 @@ follower_arms:
 cameras:
   cam_high:
     _target_: lerobot.common.robot_devices.cameras.intelrealsense.IntelRealSenseCamera
-    serial_number: 128422271347
+    serial_number: 243522072650
     fps: 30
     width: 640
     height: 480
   cam_low:
     _target_: lerobot.common.robot_devices.cameras.intelrealsense.IntelRealSenseCamera
-    serial_number: 130322270656
+    serial_number: 246322301893
     fps: 30
     width: 640
     height: 480
   cam_left_wrist:
     _target_: lerobot.common.robot_devices.cameras.intelrealsense.IntelRealSenseCamera
-    serial_number: 218622272670
+    serial_number: 241122072859
     fps: 30
     width: 640
     height: 480
   cam_right_wrist:
     _target_: lerobot.common.robot_devices.cameras.intelrealsense.IntelRealSenseCamera
-    serial_number: 130322272300
+    serial_number: 241122071122
     fps: 30
     width: 640
     height: 480

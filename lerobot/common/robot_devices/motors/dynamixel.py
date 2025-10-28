@@ -486,11 +486,13 @@ class DynamixelMotorsBus:
             elif CalibrationMode[calib_mode] == CalibrationMode.LINEAR:
                 start_pos = self.calibration["start_pos"][calib_idx]
                 end_pos = self.calibration["end_pos"][calib_idx]
-
+                print(self.calibration["start_pos"])
+                print(self.calibration["end_pos"])
                 # Rescale the present position to a nominal range [0, 100] %,
                 # useful for joints with linear motions like Aloha gripper
+                print(f"start_pos: {start_pos}, end_pos: {end_pos}, values[i]: {values[i]}")
                 values[i] = (values[i] - start_pos) / (end_pos - start_pos) * 100
-
+               
                 if (values[i] < LOWER_BOUND_LINEAR) or (values[i] > UPPER_BOUND_LINEAR):
                     raise JointOutOfRangeError(
                         f"Wrong motor position range detected for {name}. "
